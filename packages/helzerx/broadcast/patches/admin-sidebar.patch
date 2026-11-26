@@ -1,0 +1,16 @@
+--- a/resources/views/layouts/admin.blade.php
++++ b/resources/views/layouts/admin.blade.php
+@@ -122,6 +122,13 @@
+                             <i class="fa fa-server"></i> <span>Servers</span>
+                         </a>
+                     </li>
++                    @if(Auth::user()->root_admin)
++                        <li class="{{ ! starts_with(Route::currentRouteName(), 'admin.helzerx.') ?: 'active' }}">
++                            <a href="{{ route('admin.helzerx.broadcast.index') }}">
++                                <i class="fa fa-bullhorn"></i> <span>HelzerX Broadcast</span>
++                            </a>
++                        </li>
++                    @endif
+                     <li class="header">SERVICE MANAGEMENT</li>
+                     <li class="{{ ! starts_with(Route::currentRouteName(), 'admin.mounts') ?: 'active' }}">
+                         <a href="{{ route('admin.mounts') }}">

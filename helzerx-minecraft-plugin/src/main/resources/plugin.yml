@@ -1,0 +1,21 @@
+name: HelzerXBroadcast
+version: '1.0.0'
+main: com.helzerx.broadcast.HelzerXBroadcastPlugin
+api-version: '1.19'
+folia-supported: true
+author: HelzerX Hosting
+description: Official HelzerX Hosting in-game announcement & maintenance broadcast receiver.
+
+commands:
+  helzerxbroadcast:
+    description: Manage or inspect HelzerX Broadcast plugin status
+    usage: /helzerxbroadcast <status|reload>
+    permission: helzerx.broadcast.admin
+
+permissions:
+  helzerx.broadcast.receive:
+    description: Allows player to receive hosting broadcasts
+    default: true
+  helzerx.broadcast.admin:
+    description: Allows server owner to check plugin status and reload config
+    default: op

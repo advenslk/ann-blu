@@ -1,0 +1,6 @@
+{
+  "name": "HelzerX Broadcast System",
+  "description": "Pterodactyl Panel broadcast integration, Minecraft plugin, SSE edge gateway, and node reboot orchestrator for HelzerX Hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=HelzerX Hosting Node Reboot Agent
+After=network-online.target wings.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/helzerx/node-agent.env
+ExecStart=/usr/local/bin/helzerx-node-agent
+Restart=always
+RestartSec=3
+NoNewPrivileges=false
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

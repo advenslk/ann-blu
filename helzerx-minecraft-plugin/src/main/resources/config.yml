@@ -1,0 +1,23 @@
+# HelzerX Broadcast Plugin Configuration
+api:
+  base-url: "https://panel.helzerx.com/api/helzerx/v1/plugin"
+  connect-timeout-seconds: 10
+  read-timeout-seconds: 60
+
+auth:
+  # Can also be injected automatically via Pterodactyl environment variables HX_KEY_ID and HX_SECRET
+  key-id: ""
+  secret: ""
+
+transport:
+  # auto = SSE primary with automatic HTTP polling fallback
+  mode: "auto"
+  poll-interval-seconds: 15
+  heartbeat-interval-seconds: 30
+  sse-probe-interval-seconds: 120
+
+display:
+  enforced-prefix: "[From Hosting]"
+  title-fade-in-ticks: 10
+  title-stay-ticks: 80
+  title-fade-out-ticks: 20
